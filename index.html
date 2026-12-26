@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>Privacy Policy — Corbahtoh</title>
+  <style>
+    :root {
+      --bg: #08091a;
+      --bg-glow: #28246e;
+      --card: #161838;
+      --card-top: #22244e;
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --subtle: #94a3b8;
+      --mint: #7ce8c6;
+      --mint-ink: #05261e;
+      --ice: #eef2ff;
+      --amber: #fbbf24;
+      --amber-bg: rgba(251, 191, 36, 0.12);
+      --amber-border: rgba(251, 191, 36, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      background-image: radial-gradient(circle at 88% 8%, var(--bg-glow) 0%, rgba(8, 9, 26, 0) 52%);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header {
+      margin-bottom: 28px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--mint);
+      color: var(--mint-ink);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--subtle);
+      font-size: 0.95rem;
+    }
+
+    .card {
+      background: linear-gradient(180deg, var(--card-top) 0%, var(--card) 100%);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px 26px;
+      margin-bottom: 20px;
+    }
+
+    .summary-card {
+      border-color: rgba(124, 232, 198, 0.35);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      color: var(--ice);
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: rgba(8, 9, 26, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 6px;
+      padding: 2px 6px;
+      color: var(--mint);
+    }
+
+    a {
+      color: var(--mint);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(124, 232, 198, 0.4);
+    }
+
+    a:hover,
+    a:focus {
+      color: var(--ice);
+      border-bottom-color: var(--ice);
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--subtle);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 24px 14px 48px;
+      }
+      .card {
+        padding: 20px 18px;
+        border-radius: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Offline-First &bull; Zero Knowledge</span>
+      <h1>Privacy Policy for Corbahtoh</h1>
+      <p class="meta">Package ID: <code>com.corbahtoh.app</code> &nbsp;&bull;&nbsp; Effective Date: December 26, 2026</p>
+    </header>
+
+    <section class="card summary-card">
+      <h2>Short Summary</h2>
+      <p>
+        <strong>Corbahtoh collects, transmits, sells, and shares zero personal data.</strong>
+        Corbahtoh is an offline-first password vault and password generator. It explicitly strips the
+        Android <code>INTERNET</code> permission from its application manifest, has no backend servers,
+        no user accounts, no advertising SDKs, no analytics, and no crash telemetry.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>1. Data Collection and Sharing</h2>
+      <ul>
+        <li><strong>Personal information collected off-device:</strong> None.</li>
+        <li><strong>Third-party analytics, ads, or trackers:</strong> None.</li>
+        <li><strong>Network access:</strong> None. The <code>android.permission.INTERNET</code> permission is explicitly removed via <code>tools:node="remove"</code> so the app cannot connect to the internet.</li>
+        <li><strong>Data sharing:</strong> None. Because data never leaves your device unless you explicitly export a backup file yourself, no data is shared with the developer or any third party.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Local On-Device Storage and Encryption</h2>
+      <p>
+        All vault entries, custom fields, TOTP secrets, password history, and settings are stored exclusively
+        inside the app's private local storage on your Android device:
+      </p>
+      <ul>
+        <li>Keys are derived locally from your Master Password using <strong>Argon2id</strong> (<code>64 MiB, t=3, p=2</code>).</li>
+        <li>Vault secrets and sensitive metadata are encrypted with <strong>Google Tink AES-256-GCM</strong>.</li>
+        <li>If you enable biometric unlock, an optional biometric-bound key envelope is stored in the device's hardware-backed <strong>Android Keystore</strong> (requiring explicit user confirmation).</li>
+        <li>Corbahtoh sets <code>FLAG_SECURE</code> on its screens to help prevent screenshots and screen recording of sensitive vault contents.</li>
+        <li>Corbahtoh clears unlocked encryption keys from memory automatically when the app locks or moves to the background according to your auto-lock timeout.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Backups and Device Transfers</h2>
+      <ul>
+        <li><strong>Automatic cloud backup &amp; device-to-device transfer:</strong> Disabled via <code>android:allowBackup="false"</code>, <code>android:fullBackupContent="false"</code>, and strict exclusions in <code>data_extraction_rules.xml</code>.</li>
+        <li><strong>Manual encrypted backups &amp; CSV imports:</strong> Performed strictly when you initiate them through the Android Storage Access Framework (SAF). Any exported <code>.corbahtoh</code> archive is encrypted locally with a passphrase you choose and saved only to the location you pick.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Permissions and System Integrations</h2>
+      <ul>
+        <li><strong>Biometric / Fingerprint (<code>USE_BIOMETRIC</code>, <code>USE_FINGERPRINT</code>):</strong> Used strictly to unlock your local vault on-device when you enable biometric unlock. Corbahtoh never accesses raw biometric templates.</li>
+        <li><strong>Overlay Protection (<code>HIDE_OVERLAY_WINDOWS</code>):</strong> Used on Android 12+ to hide non-system overlay windows above Corbahtoh unlock screens to defend against tapjacking attacks.</li>
+        <li><strong>AutofillService &amp; CredentialProviderService (Android 14+):</strong> Used locally to fill and save credentials when you request them inside other apps or browsers. Before releasing credentials, Corbahtoh verifies calling-app signing certificates and origin rules strictly on-device.</li>
+        <li><strong>Package visibility (<code>&lt;queries&gt;</code>):</strong> Narrowly scoped to launcher and browser intents for local origin verification. Corbahtoh does <strong>not</strong> request <code>QUERY_ALL_PACKAGES</code>.</li>
+        <li><strong>Clipboard:</strong> When you copy a password or TOTP code, Corbahtoh flags it as sensitive (<code>EXTRA_IS_SENSITIVE</code> on Android 13+) and automatically clears the clipboard after 45 seconds.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Data Retention and Deletion</h2>
+      <p>
+        Because Corbahtoh operates purely offline with no remote accounts, you have full control over your data:
+      </p>
+      <ul>
+        <li>You can delete individual entries or empty the in-app Trash at any time.</li>
+        <li>Clearing app storage in Android Settings or uninstalling Corbahtoh permanently deletes your local encrypted vault and key material from the device.</li>
+        <li><strong>No password recovery by the developer:</strong> We cannot reset your Master Password or decrypt your vault or exported backups.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Children's Privacy</h2>
+      <p>
+        Corbahtoh is a general utility application intended for users aged 13 and older. Because the app does
+        not collect any personal information, it does not knowingly collect personal data from children.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>
+        If future updates to Corbahtoh change how data is handled, this Privacy Policy will be updated and
+        the effective date at the top of this page will be revised.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or Corbahtoh's privacy practices, contact us:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> <a href="mailto:ctucay.terre@gmail.com">ctucay.terre@gmail.com</a></li>
+        <li><strong>Support:</strong> <a href="mailto:corbahtoh-support@googlegroups.com">corbahtoh-support@googlegroups.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      Corbahtoh &mdash; Offline-First Zero-Knowledge Android Password Vault
+    </footer>
+  </main>
+</body>
+</html>
